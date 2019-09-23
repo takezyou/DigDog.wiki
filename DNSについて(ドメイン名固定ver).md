@@ -29,7 +29,7 @@ metadata:
     nginx.ingress.kubernetes.io/rewrite-target: /$1
 spec:
  rules:
- - host: hello-world1.info
+ - host: hello-world.info
    http:
      paths:
      - path: /v1
@@ -57,7 +57,7 @@ spec:
 
 実際にブラウザからURLで参照し，  
 v1とv2に変更するとドメイン名でアクセスできていることがわかる．  
-`curl hello-world1.info/v1`とかで確認できると思われる．  
+`curl hello-world.info/v1`とかで確認できると思われる．  
 
 ---
 こっちはDNSをそれぞれ指定しなくても良いので楽ではあるが，URLが長くなる傾向にある．
